@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+:root {
+  background-color: #f5f0e6;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #fff9f4;
+  color: #48100f;
+}
+
+::selection {
+  background: #48100f;
+  color: #fff9f4;
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #48100f30 transparent;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
