@@ -136,7 +136,7 @@ export default function IntroAnimation({ onDone }: { onDone?: () => void }) {
 
   if (done) return null;
 
-  const skip = () => timeline.current?.play("exit");
+  
 
   return (
     <div
@@ -216,24 +216,7 @@ export default function IntroAnimation({ onDone }: { onDone?: () => void }) {
             <circle className="drop" cx="89" cy="259" r="3" />
           </g>
         </g>
-      </svg>
-
-      <button
-        type="button"
-        onClick={skip}
-        style={{
-          position: "absolute",
-          right: 24,
-          bottom: "calc(24px + env(safe-area-inset-bottom, 0px))",
-          background: "none",
-          border: 0,
-          padding: 8,
-          color: "#FFF9F4",
-          cursor: "pointer",
-        }}
-      >
-        Skip intro
-      </button>
+      </svg> 
     </div>
   );
 }

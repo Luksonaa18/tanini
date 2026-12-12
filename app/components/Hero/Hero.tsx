@@ -6,6 +6,7 @@ import Image from "next/image";
 import { IoAddOutline, IoCheckmarkOutline } from "react-icons/io5";
 import { Italiana } from "next/font/google";
 import { motion, AnimatePresence, MotionConfig } from "framer-motion";
+import heroImage from "@/public/Screenshot 2026-12-11 at 21.14.50.png"
 import {
   IoArrowDownOutline,
   IoSearchOutline,
@@ -56,11 +57,10 @@ const ContentPage = () => {
             className="absolute inset-0"
           >
             <Image
-              src="/hero.jpg"
+              src={heroImage}
               alt="Tanini restaurant"
               fill
               priority
-              sizes="100vw"
               className="object-cover object-center"
             />
           </motion.div>

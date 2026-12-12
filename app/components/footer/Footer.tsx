@@ -27,7 +27,7 @@ const REVIEW_URL =
 
 const Footer = () => {
   return (
-    <footer className="w-full bg-[#48100F] text-[#FFF9F4]">
+    <footer id="footer" className="w-full bg-[#48100F] text-[#FFF9F4]">
       <div className="mx-auto max-w-7xl px-6 pt-16 md:px-12 md:pt-24">
         <div className="grid grid-cols-1 gap-12 md:grid-cols-3 md:gap-16">
           <div>

@@ -14,10 +14,8 @@ const italiana = Italiana({ subsets: ["latin"], weight: "400" });
 
 const LINKS = [
   { label: "მთავარი", href: "#home" },
-  { label: "ჩვენ შესახებ", href: "#about" },
   { label: "მენიუ", href: "#menu" },
-  { label: "გალერეა", href: "#gallery" },
-  { label: "კონტაქტი", href: "#contact" },
+  { label: "კონტაქტი", href: "#footer" },
 ];
 
 const panel: Variants = {
